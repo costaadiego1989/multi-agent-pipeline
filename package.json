@@ -1,0 +1,15 @@
+{
+  "name": "aula-02-multi-agentes",
+  "type": "module",
+  "scripts": {
+    "ex1": "tsx src/01-multi-agent-pipeline.ts",
+    "ex2": "tsx src/02-pipeline-com-loop.ts"
+  },
+  "dependencies": {
+    "@types/node": "^26.1.0",
+    "dotenv": "^17.4.2",
+    "openai": "^6.45.0",
+    "tsx": "^4.23.0",
+    "typescript": "^6.0.3"
+  }
+}
